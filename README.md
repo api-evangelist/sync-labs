@@ -1,4 +1,4 @@
-# Sync Labs (sync-labs)
+# Sync Labs
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,110 +66,171 @@
 
 Sync Labs (sync.so) provides a suite of studio-grade AI lip-sync and visual dubbing APIs. Their technology synchronizes video lip movements with any audio track using state-of-the-art models, enabling professional video dubbing, content localization, and personalized video generation at scale. Models include sync-3, lipsync-2-pro, lipsync-2, lipsync-1.9, and react-1, with support for batch processing (up to 500 videos), webhooks, Python and TypeScript SDKs, Adobe Premiere plugin, and ComfyUI integration. Backed by Y Combinator.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/sync-labs/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/sync-labs/refs/heads/main/apis.yml)
+**Areas:** Artificial Intelligence · Content Localization · Dubbing · Lip Sync · Media · Video · Visual AI
 
-## Scope
+## Sync Labs on APIs.io
 
-- **Type:** Index
-- **Position:** Consumer
-- **Access:** 3rd-Party
+Everything profiled for Sync Labs is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/sync-labs/](https://apis.io/providers/sync-labs/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (6)
 
-- Artificial Intelligence
-- Content Localization
-- Dubbing
-- Lip Sync
-- Media
-- Video
-- Visual AI
+- [Sync Labs Python SDK](https://apis.io/apis/sync-labs/sync-labs-python-sdk/) — Official Python SDK for integrating the Sync Labs lip-sync API into Python applications. Supports Python 3.8+. Install via pip install syncsdk.
+- [Sync Labs TypeScript SDK](https://apis.io/apis/sync-labs/sync-labs-typescript-sdk/) — Official TypeScript/Node.js SDK for integrating the Sync Labs API. Supports Node.js 18+. Install via npm install @sync.so/sdk.
+- [Sync Labs Assets API](https://apis.io/apis/sync-labs/sync-labs-assets-api/) — Uploaded asset management
+- [Sync Labs Batch API](https://apis.io/apis/sync-labs/sync-labs-batch-api/) — Batch processing multiple videos
+- [Sync Labs Generate API](https://apis.io/apis/sync-labs/sync-labs-generate-api/) — Lip-sync video generation operations
+- [Sync Labs Models API](https://apis.io/apis/sync-labs/sync-labs-models-api/) — Available AI model listing
 
-## Timestamps
+### Published properties
 
-- **Created:** 2026-05-03
-- **Modified:** 2026-05-19
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### MCP servers (1)
 
-### Sync Labs API
+Model Context Protocol servers that expose the API to agents.
 
-The Sync Labs REST API provides programmatic access to AI lip-sync and visual dubbing capabilities. Submit video and audio inputs to generate studio-grade synchronized output videos. Supports single generation, batch processing of up to 500 videos, asset management, cost estimation, and webhook notifications. Rate limited to 60 requests/min for generation endpoints.
+- [sync-labs](https://apis.io/servers/sync-labs/sync-labs/)
 
-- **Human URL:** [https://sync.so/api](https://sync.so/api)
-- **Base URL:** `https://api.sync.so/v2`
+#### Agentic access (1)
 
-#### Tags
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- Artificial Intelligence
-- Batch Processing
-- Dubbing
-- Lip Sync
-- Media Processing
-- Video
-- Webhooks
+- [Sync Labs Agentic Access](https://apis.io/agentic-access/sync-labs/sync-labs-agentic-access/)
 
-#### Properties
+#### JSON Schema (1)
 
-- [Documentation](https://sync.so/docs/introduction)
-- [OpenAPI](openapi/sync-labs-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/sync-labs.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sync-labs.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Pricing](https://sync.so/pricing)
-- [Quickstart](https://sync.so/docs/quickstart)
+The data models the API reads and writes.
 
-### Sync Labs Python SDK
+- [Sync Labs Generation](https://apis.io/schemas/sync-labs/sync-labs-generation/)
 
-Official Python SDK for integrating the Sync Labs lip-sync API into Python applications. Supports Python 3.8+. Install via pip install syncsdk.
+#### JSON Structure (1)
 
-- **Human URL:** [https://sync.so/docs/introduction](https://sync.so/docs/introduction)
+Data models expressed in JSON Structure.
 
-#### Tags
+- [Sync Labs Generation Structure](https://apis.io/json-structure/sync-labs/sync-labs-generation-structure/)
 
-- Python
-- SDK
+#### JSON-LD (1)
 
-#### Properties
+Linked-data contexts for the provider's vocabulary.
 
-- [Documentation](https://sync.so/docs/introduction)
-- [Py P I](https://pypi.org/project/syncsdk/)
-- [Postman Collection](collections/sync-labs.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sync-labs.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Sync Labs Context](https://apis.io/jsonld/sync-labs/sync-labs-context/)
 
-### Sync Labs TypeScript SDK
+#### Vocabulary (1)
 
-Official TypeScript/Node.js SDK for integrating the Sync Labs API. Supports Node.js 18+. Install via npm install @sync.so/sdk.
+The provider's domain terms, defined.
 
-- **Human URL:** [https://sync.so/docs/introduction](https://sync.so/docs/introduction)
+- [Sync Labs Vocabulary](https://apis.io/vocabularies/sync-labs/sync-labs-vocabulary/)
 
-#### Tags
+#### Examples (1)
 
-- JavaScript
-- Node.js
-- SDK
-- TypeScript
+Example requests and responses.
 
-#### Properties
+- [Sync Labs Create Generation Example](https://apis.io/examples/sync-labs/sync-labs-create-generation-example/)
 
-- [Documentation](https://sync.so/docs/introduction)
-- [N P M](https://www.npmjs.com/package/@sync.so/sdk)
-- [Postman Collection](collections/sync-labs.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sync-labs.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### Collections (5)
 
-## Common Properties
+Postman and Open Collection request collections.
 
-- [GitHub Organization](https://github.com/synchronicity-labs)
-- [LinkedIn](https://www.linkedin.com/company/synclabs-ai)
+- [Sync Labs API](https://apis.io/collections/sync-labs/open-sync-labs/)
+- [Sync Labs Assets API](https://apis.io/collections/sync-labs/open-sync-labs-assets-api/)
+- [Sync Labs Assets Batch API](https://apis.io/collections/sync-labs/open-sync-labs-batch-api/)
+- [Sync Labs Assets Generate API](https://apis.io/collections/sync-labs/open-sync-labs-generate-api/)
+- [Sync Labs Assets Models API](https://apis.io/collections/sync-labs/open-sync-labs-models-api/)
+
+#### Governance rules (2)
+
+Spectral rulesets for the provider's contracts.
+
+- [Sync Labs — jsonschema rules](https://apis.io/rules/sync-labs/sync-labs-jsonschema-spectral-rules/)
+- [Sync Labs API Rules](https://apis.io/rules/sync-labs/sync-labs-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Sync Labs Authentication](https://apis.io/security/sync-labs/sync-labs-authentication/)
+- [Sync Labs Domain Security](https://apis.io/security/sync-labs/sync-labs-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Sync Labs Plans Pricing](https://apis.io/plans/sync-labs/sync-labs-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Sync Labs Rate Limits](https://apis.io/rate-limits/sync-labs/sync-labs-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Sync Labs Finops](https://apis.io/finops/sync-labs/sync-labs-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
 - [Website](https://sync.so)
 - [Documentation](https://sync.so/docs/introduction)
-- [Quickstart](https://sync.so/docs/quickstart)
+- [Getting started](https://sync.so/docs/quickstart)
 - [Pricing](https://sync.so/pricing)
-- [A P I  Keys](https://sync.so/settings/api-keys)
-- [Sign Up](https://sync.so/sign-up)
-- [Contact](mailto:hello@sync.so)
-- [Y  Combinator](https://www.ycombinator.com/companies/sync-2)
-- [L L Ms Txt](https://sync.so/llms.txt)
+- [Blog](https://sync.so/blog/rss.xml)
+- [GitHub](https://github.com/synchronicity-labs)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 36.5** — thin · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.7 |
+| Contract quality | 56.1 |
+| Contract governance | 13.6 |
+| Operational transparency | 10.5 |
+| Developer ergonomics | 35.7 |
+| Access clarity | 31.6 |
+
+**Agent readiness 43.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | verified |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 15.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sync-labs/](https://apis.io/providers/sync-labs/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Sync Labs: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/sync-labs/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
