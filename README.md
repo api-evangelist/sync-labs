@@ -72,7 +72,7 @@ Sync Labs (sync.so) provides a suite of studio-grade AI lip-sync and visual dubb
 
 Everything profiled for Sync Labs is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/sync-labs/](https://apis.io/providers/sync-labs/)** — or go straight to one of the APIs or properties below.
 
-### APIs (6)
+### APIs (27)
 
 - [Sync Labs Python SDK](https://apis.io/apis/sync-labs/sync-labs-python-sdk/) — Official Python SDK for integrating the Sync Labs lip-sync API into Python applications. Supports Python 3.8+. Install via pip install syncsdk.
 - [Sync Labs TypeScript SDK](https://apis.io/apis/sync-labs/sync-labs-typescript-sdk/) — Official TypeScript/Node.js SDK for integrating the Sync Labs API. Supports Node.js 18+. Install via npm install @sync.so/sdk.
@@ -80,10 +80,37 @@ Everything profiled for Sync Labs is published on APIs.io rather than in this re
 - [Sync Labs Batch API](https://apis.io/apis/sync-labs/sync-labs-batch-api/) — Batch processing multiple videos
 - [Sync Labs Generate API](https://apis.io/apis/sync-labs/sync-labs-generate-api/) — Lip-sync video generation operations
 - [Sync Labs Models API](https://apis.io/apis/sync-labs/sync-labs-models-api/) — Available AI model listing
+- [Sync Labs Account API](https://apis.io/apis/sync-labs/sync-labs-account-api/) — The Account API from Sync Labs, for account.
+- [Sync Labs Analytics API](https://apis.io/apis/sync-labs/sync-labs-analytics-api/) — The Analytics API from Sync Labs, for analytics.
+- [Sync Labs Asset analysis API](https://apis.io/apis/sync-labs/sync-labs-asset-analysis-api/) — The Asset analysis API from Sync Labs, for asset analysis.
+- [Sync Labs Audio trims API](https://apis.io/apis/sync-labs/sync-labs-audio-trims-api/) — The Audio trims API from Sync Labs, for audio trims.
+- [Sync Labs Billing API](https://apis.io/apis/sync-labs/sync-labs-billing-api/) — The Billing API from Sync Labs, for billing.
+- [Sync Labs Dialogue Edits API](https://apis.io/apis/sync-labs/sync-labs-dialogue-edits-api/) — The Dialogue Edits API from Sync Labs, for dialogue edits.
+- [Sync Labs Dubbing API](https://apis.io/apis/sync-labs/sync-labs-dubbing-api/) — The Dubbing API from Sync Labs, for dubbing.
+- [Sync Labs Dubbing drafts API](https://apis.io/apis/sync-labs/sync-labs-dubbing-drafts-api/) — The Dubbing drafts API from Sync Labs, for dubbing drafts.
+- [Sync Labs Errors API](https://apis.io/apis/sync-labs/sync-labs-errors-api/) — The Errors API from Sync Labs, for errors.
+- [Sync Labs Feedback API](https://apis.io/apis/sync-labs/sync-labs-feedback-api/) — The Feedback API from Sync Labs, for feedback.
+- [Sync Labs Generation Health API](https://apis.io/apis/sync-labs/sync-labs-generation-health-api/) — The Generation Health API from Sync Labs, for generation health.
+- [Sync Labs Generations API](https://apis.io/apis/sync-labs/sync-labs-generations-api/) — The Generations API from Sync Labs, for generations.
+- [Sync Labs Invitations API](https://apis.io/apis/sync-labs/sync-labs-invitations-api/) — The Invitations API from Sync Labs, for invitations.
+- [Sync Labs Organizations API](https://apis.io/apis/sync-labs/sync-labs-organizations-api/) — The Organizations API from Sync Labs, for organizations.
+- [Sync Labs Projects API](https://apis.io/apis/sync-labs/sync-labs-projects-api/) — The Projects API from Sync Labs, for projects.
+- [Sync Labs Reviewed dubbing API](https://apis.io/apis/sync-labs/sync-labs-reviewed-dubbing-api/) — The Reviewed dubbing API from Sync Labs, for reviewed dubbing.
+- [Sync Labs Text To Speech API](https://apis.io/apis/sync-labs/sync-labs-text-to-speech-api/) — The Text-to-Speech API from Sync Labs, for text-to-speech.
+- [Sync Labs Transcriptions API](https://apis.io/apis/sync-labs/sync-labs-transcriptions-api/) — The Transcriptions API from Sync Labs, for transcriptions.
+- [Sync Labs Usage API](https://apis.io/apis/sync-labs/sync-labs-usage-api/) — The Usage API from Sync Labs, for usage.
+- [Sync Labs Voices API](https://apis.io/apis/sync-labs/sync-labs-voices-api/) — The Voices API from Sync Labs, for voices.
+- [Sync Labs Health Check API](https://apis.io/apis/sync-labs/sync-labs-health-check-api/) — The Health Check API from Sync Labs, for health check.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Sync Labs Webhooks](https://apis.io/asyncapis/sync-labs/sync-labs-webhooks/)
 
 #### MCP servers (1)
 
@@ -97,16 +124,22 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Sync Labs Agentic Access](https://apis.io/agentic-access/sync-labs/sync-labs-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (12)
 
 The data models the API reads and writes.
 
+- [AccountOverviewDto](https://apis.io/schemas/sync-labs/sync-labs-account-overview-dto/)
 - [BatchRequest](https://apis.io/schemas/sync-labs/sync-labs-batch-request/)
 - [BatchResponse](https://apis.io/schemas/sync-labs/sync-labs-batch-response/)
+- [DialogueEditJobDto](https://apis.io/schemas/sync-labs/sync-labs-dialogue-edit-job-dto/)
 - [Sync Labs Generation](https://apis.io/schemas/sync-labs/sync-labs-generation/)
+- [GenerationDto](https://apis.io/schemas/sync-labs/sync-labs-generation-dto/)
 - [GenerationRequest](https://apis.io/schemas/sync-labs/sync-labs-generation-request/)
 - [GenerationResponse](https://apis.io/schemas/sync-labs/sync-labs-generation-response/)
 - [Model](https://apis.io/schemas/sync-labs/sync-labs-model/)
+- [PaginatedProjectsResponseDto](https://apis.io/schemas/sync-labs/sync-labs-paginated-projects-response-dto/)
+- [ProjectDto](https://apis.io/schemas/sync-labs/sync-labs-project-dto/)
+- [ReviewProductionDto](https://apis.io/schemas/sync-labs/sync-labs-review-production-dto/)
 
 #### JSON Structure (1)
 
